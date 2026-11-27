@@ -3,150 +3,374 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abinash Phaju, DevOps and Infrastructure Engineer</title>
+<title>Abinash Phaju | DevOps and Infrastructure Engineer, Nepal</title>
+<meta name="description" content="Abinash Phaju is a DevOps and infrastructure engineer from Bhaktapur, Nepal. CI/CD, Docker, Kubernetes, AWS, Ansible and ISP networking.">
+<meta name="theme-color" content="#060b1c">
+<meta property="og:title" content="Abinash Phaju | DevOps and Infrastructure Engineer">
+<meta property="og:description" content="CI/CD, Docker, Kubernetes, AWS, Ansible and ISP networking. Based in Bhaktapur, Nepal.">
+<meta property="og:image" content="portfolio.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060b1c'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23f5b94a'%3EAP%3C/text%3E%3C/svg%3E">
 <style>
-  /* Change these colors to restyle the whole page */
-  :root {
-    --bg-top: #1b1f4b;      /* background, top left */
-    --bg-bottom: #0f4c5c;   /* background, bottom right */
-    --text: #f1f5f9;
-    --muted: #b6c2d1;
-    --accent: #fcd34d;      /* headings and links */
-    --card: rgba(255, 255, 255, 0.07);
-  }
+:root{
+  --bg:#060b1c;
+  --panel:#0c1432;
+  --line:#1e2c5a;
+  --text:#e8eefc;
+  --muted:#a1afd3;
+  --blue:#4da3ff;
+  --gold:#f5b94a;
+  --green:#34d399;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(900px 520px at 88% -4%,rgba(77,163,255,.20),transparent 62%),
+    radial-gradient(700px 520px at -8% 34%,rgba(245,185,74,.08),transparent 60%);
+  background-repeat:no-repeat;
+  color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:18px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+p{margin:0 0 1em}
+h1,h2,h3{margin:0;line-height:1.1}
+.mono{font-family:var(--mono)}
 
-  body {
-    margin: 0;
-    padding: 24px;
-    background: linear-gradient(160deg, var(--bg-top), var(--bg-bottom)) fixed;
-    color: var(--text);
-    font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-    font-size: 18px;
-    line-height: 1.6;
-  }
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(6,11,28,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.brand{font-family:var(--mono);font-weight:700;color:var(--text);text-decoration:none}
+.brand span{color:var(--gold)}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--muted);text-decoration:none;font-size:16px}
+.nav ul a:hover{color:var(--text)}
+@media (max-width:760px){.nav ul{display:none}}
 
-  main { max-width: 760px; margin: 0 auto; }
-  a { color: var(--accent); }
-  h1 { font-size: 2.8rem; margin: 40px 0 4px; }
-  h2 { color: var(--accent); margin: 0 0 12px; }
-  h3 { margin: 18px 0 0; }
-  p { margin: 6px 0; }
-  ul { margin: 6px 0 0; padding-left: 20px; }
-  .muted { color: var(--muted); }
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--line);color:var(--text)}
+.btn:hover{border-color:var(--blue);color:var(--blue)}
+.btn.main{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.btn.main:hover{background:#ffd27a;border-color:#ffd27a;color:#1a1405}
 
-  section {
-    background: var(--card);
-    border-radius: 14px;
-    padding: 24px;
-    margin: 24px 0;
-  }
+/* hero */
+.hero{padding:72px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.prompt{font-family:var(--mono);color:var(--gold);font-size:15px;margin:0 0 18px}
+.hero h1{font-size:clamp(3rem,8vw,5.6rem);font-weight:800;letter-spacing:-.035em;line-height:.98;margin-bottom:18px}
+.hero h1 span{background:linear-gradient(90deg,var(--blue),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-family:var(--mono);color:var(--muted);font-size:16px;margin:0 0 18px}
+.lede{font-size:1.2rem;max-width:30em;margin-bottom:28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;font-family:var(--mono);font-size:14px;color:var(--muted)}
+.facts b{color:var(--text);font-weight:500}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:8px}
+.photo{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 0 1px rgba(77,163,255,.18),0 30px 80px rgba(20,80,200,.35)}
+.photo img{display:block;width:100%;height:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:40px}}
 
-  .links a { margin-right: 16px; font-weight: 600; }
+/* sections */
+section{padding:84px 0;border-top:1px solid var(--line)}
+.label{font-family:var(--mono);color:var(--gold);font-size:14px;margin:0 0 10px}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.02em;margin-bottom:36px}
+
+/* about */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+.about p{color:var(--text);max-width:34em}
+.about dl{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px 24px}
+.about dl div{padding:14px 0;border-bottom:1px solid var(--line)}
+.about dl div:last-child{border-bottom:0}
+.about dt{font-family:var(--mono);font-size:13px;color:var(--gold)}
+.about dd{margin:2px 0 0}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.group{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.group h3{font-family:var(--mono);font-size:14px;font-weight:500;color:var(--gold);margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{font-family:var(--mono);font-size:13.5px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;color:var(--text);background:rgba(77,163,255,.07)}
+
+/* work */
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:860px){.work{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{border-color:var(--blue)}
+.term{display:flex;align-items:center;gap:14px;padding:12px 16px;background:#080f26;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:13.5px;color:var(--green);overflow-x:auto;white-space:nowrap}
+.dots{display:flex;gap:6px}
+.dots i{width:10px;height:10px;border-radius:50%;background:#2a3a6e;display:block}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{font-size:1.3rem}
+.card p{color:var(--muted);margin:0}
+.card .tags{margin-top:auto;padding-top:6px}
+.card a.more{font-weight:600;text-decoration:none}
+.card a.more:hover{text-decoration:underline}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 30px;border-left:2px solid var(--line)}
+.timeline > li{position:relative;padding:0 0 40px}
+.timeline > li:last-child{padding-bottom:0}
+.timeline > li::before{content:"";position:absolute;left:-38px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.when{font-family:var(--mono);font-size:14px;color:var(--gold);margin:0 0 4px}
+.timeline h3{font-size:1.3rem;margin-bottom:2px}
+.where{color:var(--muted);margin:0 0 10px}
+.timeline ul{margin:0;padding-left:1.15em;max-width:44em}
+.timeline li li{margin-bottom:6px}
+.timeline li li::marker{color:var(--blue)}
+
+/* education */
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.edu .group h3{color:var(--text);font-family:inherit;font-size:1.1rem;font-weight:600;margin-bottom:4px}
+.edu .group p{margin:0;color:var(--muted);font-size:16px}
+.edu .group .when{margin-bottom:8px}
+
+/* contact */
+.contact h2{margin-bottom:20px}
+.mail{display:inline-block;font-size:clamp(1.3rem,4.5vw,2.4rem);font-weight:800;letter-spacing:-.02em;color:var(--text);text-decoration-color:var(--gold);text-decoration-thickness:3px;margin-bottom:22px;word-break:break-word}
+.mail:hover{color:var(--gold)}
+.contact p{color:var(--muted);max-width:32em}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;font-family:var(--mono)}
+
+/* reveal on scroll (only when JS is running) */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<main>
 
-  <h1>Abinash Phaju</h1>
-  <p><strong>DevOps and infrastructure engineer</strong></p>
-  <p class="muted">Bhaktapur, Nepal</p>
-  <p class="links">
-    <a href="mailto:Faazuavi16@gmail.com">Email</a>
-    <a href="https://github.com/Newamiracle">GitHub</a>
-    <a href="https://www.linkedin.com/in/abinash-phaju16newa">LinkedIn</a>
-  </p>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">abinash<span>.</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+    </ul>
+    <a class="btn main" href="#contact">Contact</a>
+  </div>
+</nav>
 
-  <section>
-    <h2>About</h2>
-    <p>I started out fixing faults on live ISP networks. Now I build the pipelines and servers that get software shipped and keep it running. I have more than six years in IT and I am looking for a remote DevOps or infrastructure role.</p>
+<main id="top">
+
+  <header class="hero">
+    <div class="wrap">
+      <div>
+        <p class="prompt">abinash@phaju:~$ whoami</p>
+        <h1>Abinash <span>Phaju</span></h1>
+        <p class="role">// DevOps and infrastructure engineer</p>
+        <p class="lede">I came to DevOps from ISP network operations, so I care about uptime. Now I build the CI/CD pipelines, containers and servers that get software shipped and keep it running.</p>
+        <div class="actions">
+          <a class="btn main" href="#work">View work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn" href="https://github.com/Newamiracle">GitHub</a>
+        </div>
+        <div class="facts">
+          <span>location <b>Bhaktapur, Nepal</b></span>
+          <span><i class="dot"></i>status <b>open to remote roles</b></span>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="portfolio.jpg" width="1000" height="1000" alt="Abinash Phaju standing in front of the Boudhanath Stupa, surrounded by the logos of tools he works with: AWS, Jenkins, Kubernetes, Docker, Nginx, Ansible, Cisco and MikroTik.">
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap">
+      <p class="label">01 / About</p>
+      <h2>Servers, pipelines and networks.</h2>
+      <div class="about">
+        <div class="reveal">
+          <p>I have more than six years in IT. I started on ISP networks, fixing escalated faults and running OLT platforms, then moved into web hosting and cloud deployments.</p>
+          <p>At Trikon Innovation I built CI/CD pipelines with GitHub Actions and Jenkins, ran Docker environments on Linux, and supported AWS infrastructure. I want to take on bigger cloud and automation work with a remote team.</p>
+        </div>
+        <dl class="reveal">
+          <div><dt>open to</dt><dd>DevOps, cloud and infrastructure roles</dd></div>
+          <div><dt>location</dt><dd>Bhaktapur, Nepal. Remote or hybrid.</dd></div>
+          <div><dt>trained</dt><dd>DevOps course, Deerwalk Training Center</dd></div>
+          <div><dt>languages</dt><dd>Nepali, English, Newari</dd></div>
+        </dl>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Skills</h2>
-    <ul>
-      <li><strong>Cloud:</strong> AWS (EC2, S3, VPC)</li>
-      <li><strong>CI/CD:</strong> GitHub Actions, Jenkins</li>
-      <li><strong>Containers:</strong> Docker, Docker Compose, Kubernetes</li>
-      <li><strong>Automation:</strong> Ansible, Bash</li>
-      <li><strong>Linux and systems:</strong> Linux servers, SSH, VMware, VirtualBox</li>
-      <li><strong>Networking:</strong> TCP/IP, VLANs, VPN, Mikrotik, Cisco, GPON, Wireshark</li>
-      <li><strong>Web and APIs:</strong> Nginx, Postman, WordPress, HTML, CSS, JavaScript</li>
-    </ul>
+  <section id="stack">
+    <div class="wrap">
+      <p class="label">02 / Stack</p>
+      <h2>What I work with.</h2>
+      <div class="stack">
+        <div class="group reveal"><h3>cloud</h3><ul class="tags"><li>AWS</li><li>EC2</li><li>S3</li><li>VPC</li></ul></div>
+        <div class="group reveal"><h3>containers</h3><ul class="tags"><li>Docker</li><li>Docker Compose</li><li>Kubernetes</li></ul></div>
+        <div class="group reveal"><h3>ci/cd</h3><ul class="tags"><li>GitHub Actions</li><li>Jenkins</li></ul></div>
+        <div class="group reveal"><h3>automation</h3><ul class="tags"><li>Ansible</li><li>Bash</li></ul></div>
+        <div class="group reveal"><h3>linux and systems</h3><ul class="tags"><li>Linux</li><li>SSH</li><li>VMware</li><li>VirtualBox</li></ul></div>
+        <div class="group reveal"><h3>networking</h3><ul class="tags"><li>TCP/IP</li><li>VLAN</li><li>VPN</li><li>MikroTik</li><li>Cisco</li><li>GPON</li><li>Wireshark</li></ul></div>
+        <div class="group reveal"><h3>web and apis</h3><ul class="tags"><li>Nginx</li><li>Postman</li><li>WordPress</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Experience</h2>
+  <section id="work">
+    <div class="wrap">
+      <p class="label">03 / Selected work</p>
+      <h2>Things I have built.</h2>
+      <div class="work">
 
-    <h3>DevOps Associate, Trikon Innovation</h3>
-    <p class="muted">Feb 2025 to Aug 2026</p>
-    <ul>
-      <li>Built CI/CD pipelines in GitHub Actions and Jenkins.</li>
-      <li>Managed Docker and Docker Compose environments.</li>
-      <li>Administered Linux servers and automated tasks with Bash and Ansible.</li>
-      <li>Supported AWS infrastructure (EC2, S3, VPC).</li>
-    </ul>
+        <article class="card reveal">
+          <div class="term"><span class="dots"><i></i><i></i><i></i></span><span>$ docker compose up -d</span></div>
+          <div class="body">
+            <h3>MERN stack app</h3>
+            <p>A MongoDB, Express, React and Node.js app run with Docker Compose, deployed to Kubernetes and AWS EC2. I tested the API in Postman with GET, POST, PUT and DELETE requests.</p>
+            <ul class="tags"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li><li>Docker</li><li>Kubernetes</li><li>Postman</li></ul>
+          </div>
+        </article>
 
-    <h3>WordPress Developer, Smartsites Nepal</h3>
-    <p class="muted">Jan 2024 to Dec 2024</p>
-    <ul>
-      <li>Hosted and deployed client sites on AWS, GoDaddy and T35.</li>
-      <li>Built WordPress, Shopify and Wix sites.</li>
-    </ul>
+        <article class="card reveal">
+          <div class="term"><span class="dots"><i></i><i></i><i></i></span><span>$ curl localhost</span></div>
+          <div class="body">
+            <h3>Nginx web hosting</h3>
+            <p>Set up an Nginx web server and served a test page that says "Hello from Nginx".</p>
+            <ul class="tags"><li>Nginx</li><li>Linux</li></ul>
+          </div>
+        </article>
 
-    <h3>L2 Field Coordinator, Vianet Communication</h3>
-    <p class="muted">Jul 2022 to Feb 2023</p>
-    <ul>
-      <li>Solved escalated network faults and managed OLT platforms.</li>
-      <li>Coordinated field teams on installations.</li>
-    </ul>
+        <article class="card reveal">
+          <div class="term"><span class="dots"><i></i><i></i><i></i></span><span>$ git push origin main</span></div>
+          <div class="body">
+            <h3>This portfolio</h3>
+            <p>Written by hand in HTML and CSS. A GitHub Actions workflow publishes it to GitHub Pages on every push to main.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>GitHub Actions</li><li>GitHub Pages</li></ul>
+          </div>
+        </article>
 
-    <h3>L1 Field Support Executive, Vianet Communication</h3>
-    <p class="muted">Jul 2019 to Jul 2022</p>
-    <ul>
-      <li>Gave first-line support to home and office customers.</li>
-      <li>Configured and fixed routers from many brands.</li>
-    </ul>
+        <article class="card reveal">
+          <div class="term"><span class="dots"><i></i><i></i><i></i></span><span>$ ansible-playbook -i hosts site.yml</span></div>
+          <div class="body">
+            <h3>DevOps class work</h3>
+            <p>Exercises from my 60-hour DevOps course, including Ansible inventories and playbooks.</p>
+            <ul class="tags"><li>Ansible</li><li>YAML</li><li>Linux</li></ul>
+            <a class="more" href="https://github.com/Newamiracle/devopClass">See the repository &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Projects</h2>
+  <section id="experience">
+    <div class="wrap">
+      <p class="label">04 / Experience</p>
+      <h2>Where I have worked.</h2>
+      <ol class="timeline">
 
-    <h3>MERN stack app</h3>
-    <ul>
-      <li>Ran the app with Docker and Docker Compose.</li>
-      <li>Deployed it to Kubernetes and AWS EC2.</li>
-      <li>Tested the API in Postman with GET, POST, PUT and DELETE requests.</li>
-    </ul>
+        <li class="reveal">
+          <p class="when">Feb 2025 to Aug 2026</p>
+          <h3>DevOps Associate</h3>
+          <p class="where">Trikon Innovation, Nepal</p>
+          <ul>
+            <li>Built and maintained CI/CD pipelines in GitHub Actions and Jenkins that run builds, tests and deployments automatically.</li>
+            <li>Packaged applications with Docker and Docker Compose and managed the containerized environments.</li>
+            <li>Administered Linux servers and automated routine tasks with Bash and Ansible.</li>
+            <li>Supported AWS infrastructure (EC2, S3, VPC) and applied Infrastructure as Code practices.</li>
+            <li>Monitored application and infrastructure performance to keep services available.</li>
+          </ul>
+        </li>
 
-    <h3>Nginx web hosting</h3>
-    <ul>
-      <li>Set up an Nginx server and served a "Hello from Nginx" page.</li>
-    </ul>
+        <li class="reveal">
+          <p class="when">Jan 2024 to Dec 2024</p>
+          <h3>WordPress Developer</h3>
+          <p class="where">Smartsites Nepal, Baneshwor, Kathmandu</p>
+          <ul>
+            <li>Handled hosting and deployment for client sites on AWS, GoDaddy and T35 Hosting, including DNS and server configuration.</li>
+            <li>Built WordPress sites with Elementor and Divi, and Shopify and Wix storefronts.</li>
+            <li>Improved on-page SEO and site performance.</li>
+          </ul>
+        </li>
 
-    <h3>This portfolio</h3>
-    <ul>
-      <li>Written in plain HTML and CSS.</li>
-      <li>Deployed with a GitHub Actions workflow to GitHub Pages on every push.</li>
-    </ul>
+        <li class="reveal">
+          <p class="when">Jul 2022 to Feb 2023</p>
+          <h3>L2 Field Coordinator</h3>
+          <p class="where">Vianet Communication Ltd., Jawalakhel, Lalitpur</p>
+          <ul>
+            <li>Led the fix for escalated network faults: slow or no internet, VPN issues, IPTV buffering and VLAN mismatches.</li>
+            <li>Operated OLT platforms (Nokia, Raisecom, ZTE), including ONT/ONU registration and VLAN provisioning.</li>
+            <li>Coordinated field teams on ONU, ONT, router and access point installations.</li>
+            <li>Wrote technical documentation and escalation reports that helped improve SLA compliance.</li>
+          </ul>
+        </li>
 
-    <h3>DevOps class work</h3>
-    <ul>
-      <li>Ansible and other exercises from my DevOps course. <a href="https://github.com/Newamiracle/devopClass">See the repository</a>.</li>
-    </ul>
+        <li class="reveal">
+          <p class="when">Jul 2019 to Jul 2022</p>
+          <h3>L1 Field Support Executive</h3>
+          <p class="where">Vianet Communication Ltd., Bhaktapur</p>
+          <ul>
+            <li>Gave first-line support to home and SoHo customers by phone, remote desktop and on-site visits.</li>
+            <li>Configured and troubleshot routers from Mikrotik, TP-Link, Cisco, D-Link, ASUS and others.</li>
+            <li>Used Wireshark and Glasswire to trace network problems.</li>
+          </ul>
+        </li>
+
+      </ol>
+    </div>
   </section>
 
-  <section>
-    <h2>Education</h2>
-    <p><strong>DevOps course, 60 hours</strong>, Deerwalk Training Center, 2022 to 2023</p>
-    <p><strong>Bachelor of Computer Applications</strong>, Purbanchal University, 2020</p>
-    <p><strong>+2 in Computer Science</strong>, Khwopa College, 2015</p>
+  <section id="education">
+    <div class="wrap">
+      <p class="label">05 / Education and training</p>
+      <h2>How I learned.</h2>
+      <div class="edu">
+        <div class="group reveal"><p class="when">Dec 2022 to Feb 2023</p><h3>DevOps course, 60 hours</h3><p>Deerwalk Training Center. Certificate ID DTC-20230222-011.</p></div>
+        <div class="group reveal"><p class="when">2020</p><h3>Bachelor of Computer Applications</h3><p>College of Information Technology and Engineering, Purbanchal University, Biratnagar.</p></div>
+        <div class="group reveal"><p class="when">2015</p><h3>+2 in Computer Science</h3><p>Khwopa College, Dekocha, Bhaktapur.</p></div>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Contact</h2>
-    <p><a href="mailto:Faazuavi16@gmail.com">Faazuavi16@gmail.com</a></p>
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="label">06 / Contact</p>
+      <h2>Let’s build something reliable.</h2>
+      <a class="mail" href="mailto:Faazuavi16@gmail.com">Faazuavi16@gmail.com</a>
+      <p>I am open to DevOps and infrastructure roles, remote or hybrid. Email is the quickest way to reach me.</p>
+      <div class="actions">
+        <a class="btn main" href="mailto:Faazuavi16@gmail.com">Send an email</a>
+        <a class="btn" href="https://github.com/Newamiracle">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/abinash-phaju16newa">LinkedIn</a>
+      </div>
+    </div>
   </section>
 
 </main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Abinash Phaju, Bhaktapur, Nepal</div>
+</footer>
+
+<script>
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+</script>
 </body>
 </html>
